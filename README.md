@@ -4,15 +4,6 @@ I'm a computer science student at UMass Amherst (GPA 3.88, graduating May 2029).
 
 I like building systems that have to work carefully in the real world: models that recommend or detect things, agents that are not allowed to write until a person approves, and tools that help people move through a space or make a decision.
 
-## What I've worked on recently
-
-**Internships (summer 2026)**
-- **Nihilent** — Built an art discovery system that recommends paintings from natural-language conversations, plus visual search across 700+ artworks using Azure OpenAI and image recognition models.
-- **APCONIC** — Built a sales assistant for an in-plant logistics company that researches prospects, recommends products, and drafts outreach. I wrote MCP servers to pull company information from websites and connect it to customer records and email.
-- **Polo Wealth** — Built a mutual fund evaluation platform for the Indian market, including a ranking model and tools that surface overlapping holdings, sector concentration, and diversification.
-
-**Research**
-- Undergraduate researcher in Prof. Holly Yanco's Human-Robot Interaction Lab at UMass Amherst. I'm helping build a conversational robot with face tracking, speech recognition, and spoken replies, with the goal of making public-space interaction more accessible.
 
 ## Projects
 
